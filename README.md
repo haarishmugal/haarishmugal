@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://in.linkedin.com/in/haarish-mugal-375250283">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:haarishmugal5@gmail.com">
@@ -36,10 +36,6 @@
   <a href="https://haarish-portfolio-nine.vercel.app/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-00ACC1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
-  &nbsp;
-  <a href="https://github.com/haarishmugal">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
 </p>
 
 <br />
@@ -50,7 +46,7 @@
       <img src="https://komarev.com/ghpvc/?username=haarishmugal&label=Profile%20Views&color=00acc1&style=for-the-badge" alt="Profile views" />
       <br /><br />
       <ul>
-        <li><strong>MERN Stack Developer</strong> pursuing an <strong>Integrated MCA (iMCA)</strong> at L J University (2021–2026).</li>
+        <li><strong>MERN Stack Developer</strong> who completed an <strong>Integrated MCA (iMCA)</strong> at L J University (2021–2026).</li>
         <li>Completed a <strong>Web Development Internship at Max Gen Technology (Aug 2025 – Mar 2026)</strong> — building responsive React UIs, reusable components, REST API integrations, Node.js/Express backend features, and MongoDB CRUD workflows.</li>
         <li>Built <strong>Online Garbage Collection System</strong> — a role-based MERN application connecting Citizens, Collectors, and Admins with task tracking and analytics.</li>
         <li>Shipped <strong>MobileX</strong> — a responsive React e-commerce storefront with React Router, Context API cart persistence, and checkout flow.</li>
@@ -110,6 +106,15 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
   &nbsp;
   <img src="https://img.shields.io/badge/Agile_Workflows-7c3aed?style=flat-square&logoColor=white" alt="Agile Workflows" />
+
+  <br /><br />
+
+  <h4>Core &amp; Engineering Practices</h4>
+  <img src="https://img.shields.io/badge/OOP-00ACC1?style=flat-square&logoColor=white" alt="OOP" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/DSA_(Basic)-111827?style=flat-square&logoColor=white" alt="DSA Basic" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Debugging_%26_Testing-7c3aed?style=flat-square&logoColor=white" alt="Debugging and Testing" />
 </div>
 
 <br />
@@ -126,6 +131,23 @@
 |:---|:---|:---:|
 | Intern (MERN / Web Development) | **Max Gen Technology** | Aug 2025 – Mar 2026 |
 | Integrated Master of Computer Application (iMCA) | **L J University** | 2021 – 2026 |
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00ACC1&height=2&section=header" width="100%" alt="divider" />
+
+<br />
+
+<div align="center">
+  <h2>Certifications</h2>
+</div>
+
+| Certification | Issuer | Focus Areas |
+|:---|:---|:---|
+| **Foundations of User Experience (UX) Design** | Google | UX Research · Wireframing · User Flows |
+| **Networking Fundamentals** | Akamai Technologies | HTTP/S · DNS · Web Infrastructure |
+| **Introduction to HTML5** | University of Michigan | Semantic Markup · Accessibility · Standards |
+| **Prompt Engineering with GPT: Programming for Custom Content** | Coursera | Structured Prompting · Developer Workflows |
 
 <br />
 
@@ -194,14 +216,6 @@
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=haarishmugal&theme=aura" alt="GitHub stats" />
     </td>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=haarishmugal&theme=aura" alt="Repos per language" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=haarishmugal&theme=aura" alt="Most commit language" />
-    </td>
-    <td>
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=haarishmugal&theme=aura&utcOffset=5.5" alt="Productive time" />
     </td>
   </tr>
@@ -230,7 +244,7 @@
   <p>Looking for a MERN Stack or React Developer who cares about responsive UIs, clean REST APIs, and shipping reliable software?<br/>I'm open to full-time roles, internships, and meaningful collaborations.</p>
 
   <a href="https://in.linkedin.com/in/haarish-mugal-375250283">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:haarishmugal5@gmail.com">
@@ -244,10 +258,6 @@
   <a href="https://haarish-portfolio-nine.vercel.app/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-00ACC1?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
-
-  <br /><br />
-
-  <img src="https://komarev.com/ghpvc/?username=haarishmugal&label=Visitors&color=7c3aed&style=flat" alt="Visitor badge" />
 </div>
 
 <br />
