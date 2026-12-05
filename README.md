@@ -48,7 +48,7 @@
       <ul>
         <li><strong>MERN Stack Developer</strong> with an <strong>Integrated MCA (iMCA)</strong> from L J University (2021–2026).</li>
         <li><strong>Web Development Intern at Max Gen Technology (Aug 2025 – Mar 2026)</strong> — built responsive React UIs, reusable components, REST API integrations, Node.js/Express features, and MongoDB CRUD workflows.</li>
-        <li>Built <a href="https://github.com/haarishmugal/ecotrack"><strong>EcoTrack</strong></a> — a role-based MERN civic-tech platform with Leaflet GPS maps, Recharts analytics, automated 24h/48h/72h SLAs, and cleanup proof uploads.</li>
+        <li>Built <a href="https://wastecollection.vercel.app"><strong>EcoTrack</strong></a> — a role-based MERN civic-tech platform with Leaflet GPS maps, Recharts analytics, automated 24h/48h/72h SLAs, and cleanup proof uploads.</li>
         <li>Shipped <a href="https://zainabseafoods.vercel.app"><strong>Zainab Seafoods</strong></a> — a B2B frozen seafood export catalog &amp; quote API platform in Next.js, TypeScript, Tailwind CSS, and Framer Motion.</li>
         <li>Upgraded <a href="https://mobilex-pi.vercel.app"><strong>MobileX</strong></a> — a React e-commerce storefront with Vercel serverless APIs, PIN delivery checks, server-verified pricing, Razorpay verification, and Vitest tests.</li>
         <li>Focused on clean component architecture, <strong>JWT authentication</strong>, <strong>RESTful API design</strong>, debugging, and Agile team code reviews.</li>
@@ -137,7 +137,7 @@
 
 | Project | Overview | Tech Stack | Links |
 |:---|:---|:---|:---|
-| **EcoTrack** | Full-stack MERN civic-tech platform with Citizen/Collector/Admin portals, Leaflet GPS maps, Recharts analytics, Smart Auto-Assign &amp; 24h/48h/72h SLAs | MongoDB · Express 5 · React 19 · Node.js · Leaflet · Recharts · JWT | [GitHub](https://github.com/haarishmugal/ecotrack) · [Case Study](https://haarish-portfolio-nine.vercel.app/#projects) |
+| **EcoTrack** | Full-stack MERN civic-tech platform with Citizen/Collector/Admin portals, Leaflet GPS maps, Recharts analytics, Smart Auto-Assign &amp; 24h/48h/72h SLAs | MongoDB · Express 5 · React 19 · Node.js · Leaflet · Recharts · JWT | [GitHub](https://github.com/haarishmugal/ecotrack) · [Live Demo](https://wastecollection.vercel.app) |
 | **Zainab Seafoods** | B2B frozen seafood export platform with a searchable 39-product catalog (`GET /api/products`) and quote inquiry API (`POST /api/inquiry`) | Next.js 16 · TypeScript · React 19 · Tailwind CSS · Framer Motion | [GitHub](https://github.com/haarishmugal/Zainab-seafoods) · [Live Demo](https://zainabseafoods.vercel.app) |
 | **MobileX** | Responsive mobile accessories storefront with device selector, order tracking, PIN delivery checks, server-verified totals, and Razorpay verification | React 19 · React Router · Vercel API · Razorpay · Tailwind CSS · Vitest | [GitHub](https://github.com/haarishmugal/mobilex) · [Live Demo](https://mobilex-pi.vercel.app) |
 | **Developer Portfolio** | Interactive personal portfolio featuring architecture case studies, two-ring tech stack matrix, live GitHub snapshot, certifications, and resume | React · Tailwind CSS · Framer Motion · Three.js · Vite | [GitHub](https://github.com/haarishmugal/Haarish-portfolio) · [Live Site](https://haarish-portfolio-nine.vercel.app/) |
