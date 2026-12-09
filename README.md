@@ -3,19 +3,19 @@
 <h1 align="center">Haarish Mugal</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00ACC1&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;MongoDB+%C2%B7+Express.js+%C2%B7+React.js+%C2%B7+Node.js;Next.js+%C2%B7+TypeScript+%C2%B7+REST+APIs;Building+responsive%2C+full-stack+web+applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00ACC1&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer+%C2%B7+MERN+Stack;MongoDB+%C2%B7+Express.js+%C2%B7+React.js+%C2%B7+Node.js;Next.js+%C2%B7+TypeScript+%C2%B7+REST+APIs;Building+scalable%2C+full-stack+web+applications" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <strong>Crafting responsive React &amp; Next.js interfaces and full-stack MERN applications built for real-world use.</strong>
+  <strong>Full Stack Engineer at Pelquant crafting responsive React &amp; Next.js interfaces and scalable MERN applications.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MERN_Stack-Developer-00ACC1?style=flat-square&logoColor=white" alt="MERN Stack Developer" />
+  <img src="https://img.shields.io/badge/Full_Stack_Engineer-Pelquant-00ACC1?style=flat-square&logoColor=white" alt="Full Stack Engineer at Pelquant" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/MERN_Stack-Developer-111827?style=flat-square&logoColor=white" alt="MERN Stack Developer" />
   &nbsp;
   <img src="https://img.shields.io/badge/Integrated_MCA-2021--2026-7c3aed?style=flat-square&logoColor=white" alt="Integrated MCA" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open_to-MERN_%26_React_Roles-111827?style=flat-square&logoColor=white" alt="Open to MERN and React Roles" />
   &nbsp;
   <img src="https://img.shields.io/badge/Ahmedabad-India-EA4335?style=flat-square&logo=google-maps&logoColor=white" alt="Ahmedabad, India" />
 </p>
@@ -46,12 +46,13 @@
       <img src="https://komarev.com/ghpvc/?username=haarishmugal&label=Profile%20Views&color=00acc1&style=for-the-badge" alt="Profile views" />
       <br /><br />
       <ul>
-        <li><strong>MERN Stack Developer</strong> with an <strong>Integrated MCA (iMCA)</strong> from L J University (2021–2026).</li>
-        <li><strong>Web Development Intern at Max Gen Technology (Aug 2025 – Mar 2026)</strong> — built responsive React UIs, reusable components, REST API integrations, Node.js/Express features, and MongoDB CRUD workflows.</li>
+        <li><strong>Full Stack Engineer</strong> &amp; <strong>MERN Stack Developer</strong> with an <strong>Integrated MCA (iMCA)</strong> from L J University (2021–2026).</li>
+        <li><strong>Full Stack Engineer at Pelquant (Apr 2026 – Present)</strong> — develop and maintain scalable MERN applications, reusable React UI components, third-party RESTful API integrations, and cross-device frontend performance optimizations.</li>
+        <li><strong>Intern at Max Gen Technology (Aug 2025 – Mar 2026)</strong> — built responsive React UIs, reusable components, REST API integrations, Node.js/Express features, and MongoDB CRUD workflows.</li>
         <li>Built <a href="https://wastecollection.vercel.app"><strong>EcoTrack</strong></a> — a role-based MERN civic-tech platform with Leaflet GPS maps, Recharts analytics, automated 24h/48h/72h SLAs, and cleanup proof uploads.</li>
         <li>Shipped <a href="https://zainabseafoods.vercel.app"><strong>Zainab Seafoods</strong></a> — a B2B frozen seafood export catalog &amp; quote API platform in Next.js, TypeScript, Tailwind CSS, and Framer Motion.</li>
         <li>Upgraded <a href="https://mobilex-pi.vercel.app"><strong>MobileX</strong></a> — a React e-commerce storefront with Vercel serverless APIs, PIN delivery checks, server-verified pricing, Razorpay verification, and Vitest tests.</li>
-        <li>Focused on clean component architecture, <strong>JWT authentication</strong>, <strong>RESTful API design</strong>, debugging, and Agile team code reviews.</li>
+        <li>Focused on reusable component architecture, <strong>third-party RESTful APIs</strong>, <strong>JWT authentication</strong>, debugging, and Agile team code reviews.</li>
       </ul>
     </td>
     <td width="42%" align="center" valign="middle">
@@ -114,7 +115,7 @@
       <h4>Tools, Testing &amp; Practices</h4>
       <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vite,vitest&perline=6" alt="Tools and testing icons" />
       <br /><br />
-      <img src="https://img.shields.io/badge/OOP_%26_DSA-00ACC1?style=flat-square&logoColor=white" alt="OOP and DSA" />
+      <img src="https://img.shields.io/badge/OOP_%26_Problem_Solving-00ACC1?style=flat-square&logoColor=white" alt="OOP and Problem Solving" />
       &nbsp;
       <img src="https://img.shields.io/badge/Debugging_%26_Testing-7c3aed?style=flat-square&logoColor=white" alt="Debugging and Testing" />
       &nbsp;
@@ -194,6 +195,7 @@
 
 | Role / Degree | Organization | Period |
 |:---|:---|:---:|
+| Full Stack Engineer | **Pelquant** | Apr 2026 – Present |
 | Intern (MERN / Web Development) | **Max Gen Technology** | Aug 2025 – Mar 2026 |
 | Integrated Master of Computer Application (iMCA) | **L J University** | 2021 – 2026 |
 
@@ -251,7 +253,7 @@
 
 <div align="center">
   <h2>Let's Build Something</h2>
-  <p>Looking for a MERN Stack or React / Next.js Developer who cares about responsive UIs, clean REST APIs, and shipping reliable software?<br/>I'm open to full-time roles, internships, and meaningful collaborations.</p>
+  <p>Full Stack Engineer at Pelquant building responsive React &amp; Next.js UIs, clean REST APIs, and scalable MERN applications.<br/>Open to MERN &amp; React opportunities, collaborations, or project inquiries.</p>
 
   <a href="https://in.linkedin.com/in/haarish-mugal-375250283">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
